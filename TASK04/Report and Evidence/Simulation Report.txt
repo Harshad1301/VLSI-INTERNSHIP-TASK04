@@ -1,0 +1,47 @@
+VLSI DESIGN INTERNSHIP
+TASK 04 – SIMULATION REPORT
+
+1. Project Overview
+Project: Digital Controller Simulation
+Objective: Document timing assumptions, waveform observations and simulation results.
+
+2. Tools Used
+   - EDA Playground
+   - Icarus Verilog
+   - EPWave
+   - Microsoft Excel
+
+3. Simulation Setup
+   - Design type: Combinational logic
+   - Timescale: 1ns/1ps
+   - Time unit: 1ns
+   - Time precision: 1ps
+   - Clock: Not used
+   - Input changes: Controlled using testbench delays.
+
+4. Controller Functionality
+   The controller output is based on reset, enable, input_a and input_b.
+   Boolean expression: Y = ~reset & enable & input_a & input_b
+
+5. Validation Results
+| Test | Expected | Observed | Result |
+| T01 – Normal input | 1 | 1 | PASS |
+| T02 – Unknown input | X | X | PASS |
+| T03 – Reset priority | X | X | PASS |
+
+6. Waveform Observations
+   The EPWave waveform was used to observe input and output signal transitions during simulation.
+
+7. Timing Assumptions
+   - Simulation uses 1ns/1ps timescale.
+   - No clock signal is used.
+   - Testbench delays control input application.
+   - No physical hardware timing signoff is performed.
+
+8. Limitations
+  - Simulation is performed in a digital environment.
+  - No physical hardware testing was performed.
+  - Unknown logic values are simulation values, not actual missing physical signals.
+
+9. Conclusion
+   The digital controller was simulated using Icarus Verilog. Three validation scenarios were tested and their expected and observed results were documented.

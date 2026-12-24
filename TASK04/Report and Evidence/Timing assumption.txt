@@ -1,0 +1,17 @@
+TASK 04 – TIMING ASSUMPTIONS
+
+Project: Digital Controller Simulation
+Simulation Tool: EDA Playground (Icarus Verilog)
+Simulation Timescale: 1ns/1ps
+Time Unit: 1 nanosecond
+Time Precision: 1 picosecond
+
+Timing Details:
+  1. The controller is combinational.
+  2. No clock signal is used.
+  3. Testbench delays are used to apply input changes.
+  4. A #10 delay represents 10 nanoseconds.
+  5. Output behaviour is observed after input changes.
+
+Limitations:
+  This is a digital simulation only. No physical hardware timing signoff is performed.

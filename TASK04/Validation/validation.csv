@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,output waveform.png
+T02,Missing or empty input,x,x,PASS,missing input.png
+T03,Constraint violation,x,x,PASS,constraint violation.png
+,,,,,
